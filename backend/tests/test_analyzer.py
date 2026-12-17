@@ -1,4 +1,4 @@
-"""Unit tests for the PhishingGuard.ai rule-based analyzer."""
+"""Unit tests for the PhishingGuard rule-based analyzer."""
 
 from analyzer import analyze_email, defang_url
 from samples import SAMPLE_EMAILS

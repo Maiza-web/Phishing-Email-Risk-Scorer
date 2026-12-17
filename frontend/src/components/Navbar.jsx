@@ -23,7 +23,7 @@ export default function Navbar({ engineMode }) {
           <div>
             <div className="flex items-center gap-1.5 text-lg font-bold tracking-tight text-white">
               <span>PhishingGuard</span>
-              <span className="text-pg-cyan">.ai</span>
+              <span className="text-pg-cyan"></span>
             </div>
             <p className="text-[11px] font-medium tracking-wide text-pg-steel">
               Rule-Based Threat Scoring

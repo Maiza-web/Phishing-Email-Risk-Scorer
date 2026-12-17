@@ -1,4 +1,4 @@
-"""Sample demonstration emails for PhishingGuard.ai (purely synthetic examples)."""
+"""Sample demonstration emails for PhishingGuard (purely synthetic examples)."""
 
 SAMPLE_EMAILS = [
     {

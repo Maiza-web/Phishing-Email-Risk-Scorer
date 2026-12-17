@@ -1,4 +1,4 @@
-"""Transparent, rule-based phishing email analysis engine for PhishingGuard.ai.
+"""Transparent, rule-based phishing email analysis engine for PhishingGuard.
 
 All analysis runs strictly in-memory on local input text.
 This module never sends emails, opens links, performs DNS/HTTP lookups,

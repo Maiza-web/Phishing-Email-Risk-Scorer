@@ -44,7 +44,7 @@ export default function HeroSection({ onTrySample }) {
 
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg">
               Paste any suspicious email—headers, subject, or body—into{" "}
-              <span className="font-semibold text-white">PhishingGuard.ai</span> to inspect
+              <span className="font-semibold text-white">PhishingGuard</span> to inspect
               spoofing tactics, urgency lures, risky URLs, and actionable next steps locally in
               seconds.
             </p>

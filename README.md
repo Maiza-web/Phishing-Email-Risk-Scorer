@@ -1,6 +1,6 @@
-# PhishingGuard.ai
+# PhishingGuard
 
-**PhishingGuard.ai** is a modern, local-first cybersecurity SaaS dashboard for detecting and scoring potentially phishing emails using a transparent, deterministic rule-based engine.
+**PhishingGuard** is a modern, local-first cybersecurity SaaS dashboard for detecting and scoring potentially phishing emails using a transparent, deterministic rule-based engine.
 
 ## Privacy & Safety Guarantees
 - **100% Local Processing**: All analysis runs strictly on your machine via the local Python Flask API (or the built-in parity browser engine fallback).

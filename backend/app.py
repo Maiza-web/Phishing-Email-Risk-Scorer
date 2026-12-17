@@ -1,4 +1,4 @@
-"""Local Flask API for PhishingGuard.ai.
+"""Local Flask API for PhishingGuard.
 
 Runs strictly locally: accepts pasted email text via POST /api/analyze,
 evaluates it with the rule-based analyzer, and returns structured JSON.
@@ -22,7 +22,7 @@ def health_check():
     return jsonify(
         {
             "status": "ok",
-            "service": "PhishingGuard.ai Local API",
+            "service": "PhishingGuard Local API",
             "external_transmission": False,
         }
     )

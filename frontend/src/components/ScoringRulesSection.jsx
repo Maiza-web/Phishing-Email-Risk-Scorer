@@ -15,7 +15,7 @@ export default function ScoringRulesSection({ rules }) {
                 Transparent Rule Engine
               </span>
               <h2 className="mt-0.5 text-xl font-bold text-white sm:text-2xl">
-                How PhishingGuard.ai Calculates Your 0–100 Score
+                How PhishingGuard Calculates Your 0–100 Score
               </h2>
             </div>
           </div>

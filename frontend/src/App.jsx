@@ -161,7 +161,7 @@ export default function App() {
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-4 text-xs text-slate-400 sm:flex-row sm:px-6 lg:px-8">
           <p>
             <span className="font-semibold text-white">PhishingGuard</span>
-            <span className="font-semibold text-pg-cyan">.ai</span> — Transparent,
+            <span className="font-semibold text-pg-cyan"></span> — Transparent,
             rule-based phishing detection.
           </p>
           <p>
